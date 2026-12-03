@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>My Work | Nolan's Page</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+
+    
+    <header>
+      <h1>Welcome to Nolan's Page</h1>
+      <p class="tagline">My Work: generative art, music, and data</p>
+    </header>
+
+    <main>
+
+      
+      <section>
+        <h2>Generative Art: Name Spiral</h2>
+
+        <iframe class="embed" src="https://editor.p5js.org/Nolan-IU/full/8SRzQIYbV" title="Name Spiral sketch"></iframe>
+        <p class="open-link"><a href="https://editor.p5js.org/Nolan-IU/full/8SRzQIYbV" target="_blank">Open the sketch in its own tab</a></p>
+
+        <p class="caption">This sketch draws a spiral of 75 circles, and each one gets a random color from a small palette, so it looks a little different every time it runs. What I liked most is that changing one number, the rotation amount, completely changes how tightly the circles wind around the center.</p>
+      </section>
+
+      
+      <section>
+        <h2>Strudel Song</h2>
+
+        <iframe class="embed short" src="https://strudel.cc/#Ly8gZ3VpdGFyCkxlYWRfR3VpdGFyOgpub3RlKCI8W0QyIEQyIEYyIEcyIEQyIEQyIEFiMiBHMl0gW0QzIEQzIEYzIEczIEQzIEQzIEFiMyBHM10%2BIikKLnMoImdtX2Rpc3RvcnRpb25fZ3VpdGFyIikKLmdhaW4oMC44KQoubHBmKDEyMDApCi5yb29tKDAuMykKCi8vIHNuYXJlCnNuYXJlOgpzb3VuZCgiYmQgfiBzZCB%2BIGJkIGJkIHNkIH4iKQouZ2FpbigwLjkpCgovLyBoYXRzCmhhdHM6CnNvdW5kKCI8W2hoIThdIFtoaCE3IG9oXSBbb2ggaGghN10gW2hoXT4iKQouZXZlcnkoNCwgeCA9PiB4LmZhc3QoMikp" title="Strudel song" allow="autoplay"></iframe>
+        <p class="open-link"><a href="https://strudel.cc/#Ly8gZ3VpdGFyCkxlYWRfR3VpdGFyOgpub3RlKCI8W0QyIEQyIEYyIEcyIEQyIEQyIEFiMiBHMl0gW0QzIEQzIEYzIEczIEQzIEQzIEFiMyBHM10%2BIikKLnMoImdtX2Rpc3RvcnRpb25fZ3VpdGFyIikKLmdhaW4oMC44KQoubHBmKDEyMDApCi5yb29tKDAuMykKCi8vIHNuYXJlCnNuYXJlOgpzb3VuZCgiYmQgfiBzZCB%2BIGJkIGJkIHNkIH4iKQouZ2FpbigwLjkpCgovLyBoYXRzCmhhdHM6CnNvdW5kKCI8W2hoIThdIFtoaCE3IG9oXSBbb2ggaGghN10gW2hoXT4iKQouZXZlcnkoNCwgeCA9PiB4LmZhc3QoMikp" target="_blank">Open the song in Strudel</a></p>
+
+        <p class="caption">This is a short song I coded with a distorted guitar, a snare, and hi-hats. My roommate told me the guitar got repetitive, so I made it jump up an octave every other cycle and mixed in some open hi-hats. I originally was inspired by Deftones and Nirvana, I tried to recreate a song from each band and realized how difficult it is to make music, so I settled for my small changes and figured that it was good enough. The simplicity of it accurately sums up my real life musical skills.</p>
+      </section>
+
+      
+      <section>
+        <h2>R Data Visualizations</h2>
+        <p>For these three graphs I used R to look at episode data from one of my favorite shows Parks and Recreation.</p>
+
+        <h3>Visualization 1: How Parks and Rec Episodes Measure Up</h3>
+        <img src="r-plot-1.png" alt="Green histogram of Parks and Rec episode ratings. Ratings from 7.0 to 9.0 run along the bottom and the number of episodes runs up the side. The bars rise and fall fairly evenly around the middle, with the tallest bar, about 23 episodes, near a rating of 8.3, and very few episodes below 7.2 or above 8.6.">
+        <p>This histogram shows how the ratings of all 125 episodes are spread out. Most land between about 7.4 and 8.5, and the shape is pretty even on both sides. I was surprised there weren't any big outliers, but it fits how consistently funny I think the show is.</p>
+
+        <h3>Visualization 2: Parks and Rec Ratings Across the Series</h3>
+        <img src="r-plot-2.png" alt="Green line graph of Parks and Rec episode ratings in the order the episodes aired, from episode 1 to about 125. Ratings stay between about 7 and 9. They start near 7.2 to 7.5 in the first few episodes, climb above 8, peak near 8.9 around episodes 30 to 45, and dip to about 6.9 late in the series.">
+        <p>This line graph follows each episode's rating in the order it aired. The ratings bounce around without a clear trend, but the first six episodes score lower, the best stretch is around episodes 30 to 45, and the lowest rating comes much later. I don't totally agree with those early scores, since a few of those episodes are some of my favorites.</p>
+
+        <h3>Visualization 3: Who Shows Up in Parks and Rec Descriptions?</h3>
+        <img src="r-plot-3.png" alt="Bar graph of how many episode descriptions mention each of four characters. Leslie is tallest at about 120, followed by Ron at about 67, Tom at about 61, and Andy at about 58.">
+        <p>This bar graph counts how many episode descriptions mention Leslie, Ron, Tom, and Andy. Leslie shows up almost twice as often as anyone else, which makes sense since the show centers on her. I was a little surprised that Andy came in last, because he's one of the first characters I think of.</p>
+      </section>
+
+      
+      <section>
+        <h2>Reflection</h2>
+        <p>Looking back, I really enjoyed breaking down the code and trying to learn from it. A lot of the time I was just throwing random attempts at the screen to see if anything stuck, but as the course went on I started to understand why things worked. Bringing music into code was a lot of fun and also challenging. I love listening to music, but I've learned I'm not the best at creating it. When I look at my projects together, they all started with a simple pattern and got more interesting once I added some variation. Random colors keep my spiral from looking the same twice, and alternating patterns kept my song from repeating exactly. In R, graphing the Parks and Rec data showed me things, like how steady the ratings are, that I wouldn't have noticed in a table. Since I'm studying Healthcare Administration, I'd like to see how data skills like these could help in healthcare.</p>
+      </section>
+
+    </main>
+
+    
+    <footer>
+      <p>2026 Nolan</p>
+      <p><a href="index.html">Back to About Me</a></p>
+    </footer>
+
+  </body>
+</html>
